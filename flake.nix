@@ -1,17 +1,10 @@
 {
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixpkgs-unstable";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    home-manager.url = "github:nix-community/home-manager/release-26.05";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-    # Pinned to the merge commit of PR #9701 (nushell direnv hook fix), used
-    # only to source a single module file until the fix is backported to
-    # release-26.05. `flake = false` means we consume it as a plain source tree.
-    home-manager-direnv-fix = {
-      url = "github:nix-community/home-manager/32de400b6ac9f43042bca706f4a64f6ad08117e8";
-      flake = false;
-    };
     # Community repackaging of Anthropic's official Linux .deb (nixpkgs has no
     # claude-desktop yet). Bump deliberately via flake.lock.
     claude-desktop.url = "github:aaddrick/claude-desktop-debian";

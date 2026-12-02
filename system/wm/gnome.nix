@@ -4,14 +4,6 @@
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome = {
     enable = true;
-    extraGSettingsOverrides =
-      if config.networking.hostName == "fw1325" then
-        ''
-          [org.gnome.mutter]
-          experimental-features=['scale-monitor-framebuffer', 'xwayland-native-scaling']
-        ''
-      else
-        '''';
   };
 
   # Allow Electron and Chromium applications to run without Xwayland under Wayland.
