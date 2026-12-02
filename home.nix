@@ -143,8 +143,6 @@
             github.copilot
             github.copilot-chat
             github.vscode-github-actions
-            streetsidesoftware.code-spell-checker
-            streetsidesoftware.code-spell-checker-german
             tomoki1207.pdf
           ]
         );
@@ -167,7 +165,6 @@
             };
           };
           "tinymist.formatterMode" = "typstyle";
-          "cSpell.language" = "en,de-de";
           "terminal.integrated.defaultProfile.linux" = "nushell";
           "terminal.integrated.profiles.linux" = {
             nushell = {
