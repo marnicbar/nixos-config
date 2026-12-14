@@ -133,8 +133,6 @@
             ms-vscode-remote.remote-containers
             ms-vscode-remote.remote-ssh
             myriad-dreamin.tinymist
-            github.copilot
-            github.copilot-chat
             github.vscode-github-actions
             tomoki1207.pdf
           ]
